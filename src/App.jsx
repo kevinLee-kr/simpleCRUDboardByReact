@@ -1,10 +1,10 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
+import Test from './views/Test'
 import Hello from './views/Hello'
 import { BrowserRouter, Link, Route, Router, Routes } from 'react-router-dom'
-import Test from './views/Test'
+
+import ttest from './views/ttest'
 
 function App() {
 
@@ -17,6 +17,10 @@ function App() {
       <Routes>
           <Route Component={Hello} path='/' /> 
           <Route Component={Test} path='/test' />
+          <Route Component={ttest} path='/ttest' />
+          
+          <Route Component={BoardTable} path='/BoardTable' />
+          
       </Routes>
     </BrowserRouter>
   )
